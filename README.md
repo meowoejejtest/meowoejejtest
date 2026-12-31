@@ -1,8 +1,13 @@
 
 
 <p align="center"> 
-  <img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/e07c3952-8eb6-4d10-9141-5b17207fdc41" /><br>
-$\color{rgb(31,148,0,0.4)}{\textsf{art by jewag-only on tumblr}}$
+  
+  <p align="center"> $\Huge{\textsf{I LOVE MY GF!!}}$
+  
+<p align="center"> <img width="1280" height="881" alt="image" src="https://github.com/user-attachments/assets/7de34c23-c7fa-498b-8c1c-e454c7e4e35d" />
+
+
+<p align="center"> $\color{rgb(31,148,0,0.4)}{\textsf{art by stickthings on tumblr}}$
 
 <p align="center"> $\color{rgb(255,224,148)}{\textsf{ʚ‎‏ ͜ ̩͙ ︵ ̩͙ ୨}}$ $\color{rgb(188,36,100)}{\textsf{♡}}$ $\color{rgb(255,224,148)}{\textsf{୧ ̩͙ ‏︵ ̩͙ ͜ ɞ}}$
 <p align="center"> 
@@ -14,7 +19,7 @@ $\textit{Please don't say you love me.}$
 </p>
 <p align="center">
   <strong>Crow</strong><br>
-$\scriptsize{\textsf{Alternatively: Brando, Jake, or any other name you'd like.}}$<br>
+$\scriptsize{\textsf{Alternatively: Jake, Ravenpaw, or any other name you'd like.}}$<br>
 <em>Any pronouns .</em> she/her <strong>PREFERRED</strong> !! <em>6teen</em><br>
 $\color{rgb(31,148,0)}{\textsf{Jake English kin}}$
 
@@ -57,8 +62,10 @@ $\textit{Tell me "don't", so I can crawl back in.}$
 
 <p align="center">
 <img width="629" height="234" alt="image" src="https://github.com/user-attachments/assets/05cb2356-7002-42f3-acc8-e9e7b0b3cbe1" />
+ <img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/e07c3952-8eb6-4d10-9141-5b17207fdc41" /><br>
+ $\color{rgb(31,148,0,0.4)}{\textsf{art by jewag-only on tumblr}}$
 
 
 <p align="center"> $\Huge{\textsf{Crow + Barrel Storage forever}}$<br>
-$\tiny{\textsf{W+B FOREVER}}$
+$\tiny{\textsf{I+C FOREVER}}$
 
